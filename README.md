@@ -451,7 +451,7 @@ flowchart TD
         Services[Service Layer]
         FFmpeg[FFmpeg subprocess]
         Models[AI Models]
-        Workspace[Workspace (projects, sources, output, queue, settings)]
+        Workspace[Workspace projects sources output queue settings]
     end
 
     UI -->|RPC requests| RPCImpl
