@@ -1,0 +1,7 @@
+# Optional Phase 4 dependency: face detection for 9:16 auto-reframing.
+# Install:  python -m pip install -r engine/requirements-vision.txt
+# The engine works without it (centre-crop reframing is the fallback).
+#
+# opencv-python: Apache-2.0 licence. CPU build; the YuNet detector runs on
+# the bundled ONNX DNN module (no extra runtime needed).
+opencv-python==4.14.0.94

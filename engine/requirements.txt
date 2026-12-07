@@ -1,0 +1,18 @@
+# Engine dependencies. Keep this list minimal and audited.
+#
+# Install into the bundled runtime (the app does this once, no manual pip):
+#   runtime\venv\Scripts\python.exe -m pip install -r engine\requirements.txt
+#
+# psutil: live CPU/RAM metrics (optional at runtime; engine degrades gracefully).
+# faster-whisper: local speech-to-text (MIT code; MIT model weights).
+#   Pulls in ctranslate2 (MIT), onnxruntime (MIT), av (BSD-3), tokenizers (Apache-2.0).
+#   GPU use requires CUDA/cuDNN runtime DLLs; the engine falls back to CPU.
+#
+# NOT dependencies of this product any more:
+#   Pillow  - only drew the frames of generated story videos.
+#   pyttsx3 - only spoke generated Create Video narration (and its pywin32 /
+#             comtypes payload). Windows SAPI speech in the tests is produced by
+#             PowerShell, not by this engine.
+# 9:16 face detection lives in engine/requirements-vision.txt (opencv-python).
+psutil>=5.9,<8
+faster-whisper==1.2.1

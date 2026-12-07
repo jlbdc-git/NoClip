@@ -1,0 +1,9 @@
+# Optional Phase 3 dependency: local LLM clip scoring (Qwen3 via llama.cpp).
+# Install:  python -m pip install -r engine/requirements-llm.txt
+# The engine works without it (heuristic clip scoring is the default).
+#
+# llama-cpp-python: MIT licence. The CPU wheel comes from the maintainer's
+# release index (prebuilt for CPython 3.10 win_amd64); without it pip would
+# try to compile from source against MSVC + CMake.
+--extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu
+llama-cpp-python==0.3.19

@@ -1,0 +1,2692 @@
+{
+  "generated_at": "2026-10-23T07:05:41Z",
+  "videos": [
+    {
+      "video": "golden_test_video.mp4",
+      "project_id": "p20261023070541-f11a85",
+      "elapsed_s": 123.3,
+      "status": "completed",
+      "clips": [
+        {
+          "label": "c01",
+          "path": "C:\\Users\\John Lloyd\\Desktop\\NoClip\\.e2e\\artifacts\\real-video\\real-golden_test_vi-fgmppsb9\\output\\p20261023070541-f11a85\\r-20261023150621-c001.mp4",
+          "info": {
+            "duration_s": 34.4,
+            "size_bytes": 9305345,
+            "width": 1080,
+            "height": 1920,
+            "video_codec": "h264",
+            "audio_codec": "aac",
+            "audio_channels": 2
+          },
+          "issues": [
+            {
+              "kind": "subject_tiny",
+              "detail": "1/3 samples have a tiny face",
+              "severe": false
+            }
+          ],
+          "frames": [
+            {
+              "t": 0.69,
+              "fraction": 0.02,
+              "sharpness": 733.81,
+              "faces": 1,
+              "face": {
+                "x0": 0.3639,
+                "y0": 0.4587,
+                "x1": 0.5402,
+                "y1": 0.5915,
+                "cx": 0.452,
+                "cy": 0.5251,
+                "w": 0.1763,
+                "h": 0.1328
+              },
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 65.9,
+              "luma_std": 54.2
+            },
+            {
+              "t": 8.6,
+              "fraction": 0.25,
+              "sharpness": 681.72,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 104.2,
+              "luma_std": 67.1
+            },
+            {
+              "t": 17.2,
+              "fraction": 0.5,
+              "sharpness": 889.97,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 79.9,
+              "luma_std": 62.7
+            },
+            {
+              "t": 25.8,
+              "fraction": 0.75,
+              "sharpness": 877.79,
+              "faces": 1,
+              "face": {
+                "x0": 0.4076,
+                "y0": 0.3543,
+                "x1": 0.6281,
+                "y1": 0.5233,
+                "cx": 0.5179,
+                "cy": 0.4388,
+                "w": 0.2205,
+                "h": 0.169
+              },
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 103.6,
+              "luma_std": 60.0
+            },
+            {
+              "t": 33.71,
+              "fraction": 0.98,
+              "sharpness": 860.27,
+              "faces": 4,
+              "face": {
+                "x0": 0.8441,
+                "y0": 0.4072,
+                "x1": 0.8887,
+                "y1": 0.437,
+                "cx": 0.8664,
+                "cy": 0.4221,
+                "w": 0.0446,
+                "h": 0.0298
+              },
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 95.9,
+              "luma_std": 64.9
+            }
+          ],
+          "score": {},
+          "faces_found": 3,
+          "frozen_diff": 7.48,
+          "captions_seen": 5,
+          "caption_events": 15,
+          "upscale_factor": 1.69,
+          "sharpness_values": [
+            733.81,
+            681.72,
+            889.97,
+            877.79,
+            860.27
+          ],
+          "sharpness_median": 860.27,
+          "audio": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.5,
+            "lra": 2.9
+          },
+          "edit": {
+            "keep": [
+              [
+                88.44,
+                118.18
+              ],
+              [
+                118.78,
+                121.16
+              ],
+              [
+                121.76,
+                124.04
+              ]
+            ],
+            "cuts": 2,
+            "removed_s": 1.2,
+            "applied": true,
+            "expected_s": 34.4,
+            "actual_s": 34.4
+          },
+          "qc": {
+            "passed": true,
+            "summary": "1080x1920, 34.4s, 9087 KB",
+            "issues": [],
+            "hard_failures": [],
+            "duration_s": 34.4,
+            "width": 1080,
+            "height": 1920,
+            "size_bytes": 9305345,
+            "audio": {
+              "present": true,
+              "checked": true,
+              "codec": "aac",
+              "duration_s": null
+            },
+            "decode_errors": 0,
+            "captions": {
+              "enabled": true,
+              "events": 15,
+              "layout": {
+                "checked": true,
+                "events": 15,
+                "issues": [],
+                "hard_failures": [],
+                "samples": [
+                  {
+                    "t": 1.55,
+                    "box": [
+                      306,
+                      1560,
+                      470,
+                      92
+                    ],
+                    "text": "hey guys future rack\\Nhere so the whole"
+                  },
+                  {
+                    "t": 14.35,
+                    "box": [
+                      308,
+                      1560,
+                      464,
+                      92
+                    ],
+                    "text": "the Sidemen's video\\Nand he was about to"
+                  },
+                  {
+                    "t": 25.27,
+                    "box": [
+                      270,
+                      1560,
+                      540,
+                      100
+                    ],
+                    "text": "somewhere in the What\\Ndid they just say?"
+                  },
+                  {
+                    "t": 33.73,
+                    "box": [
+                      360,
+                      1560,
+                      360,
+                      92
+                    ],
+                    "text": "Is Eric guarding\\Nin the house?"
+                  }
+                ]
+              }
+            },
+            "frames": {
+              "checked": true,
+              "samples": [
+                {
+                  "mean": 28.7,
+                  "std": 44.3,
+                  "faces": 1,
+                  "face_cx": 0.617
+                },
+                {
+                  "mean": 76.5,
+                  "std": 63.0,
+                  "faces": 0
+                },
+                {
+                  "mean": 80.9,
+                  "std": 79.0,
+                  "faces": 0
+                }
+              ],
+              "face_frames": 1,
+              "cropped_frames": 0
+            },
+            "edit": {
+              "keep": [
+                [
+                  88.44,
+                  118.18
+                ],
+                [
+                  118.78,
+                  121.16
+                ],
+                [
+                  121.76,
+                  124.04
+                ]
+              ],
+              "cuts": 2,
+              "removed_s": 1.2,
+              "applied": true,
+              "reasons": [
+                "2 pause/filler cut(s)"
+              ]
+            }
+          },
+          "reframe_mode": "fit",
+          "track_points": 0,
+          "scores": {
+            "HOOK": 4.4,
+            "CONTEXT": 9.0,
+            "BOUNDARIES": 10.0,
+            "PACING": 9.5,
+            "FRAMING": 7.0,
+            "CAPTIONS": 10.0,
+            "AUDIO": 9.9,
+            "VISUAL": 10.0,
+            "NATURALNESS": 10.0,
+            "OVERALL": 8.7,
+            "VERDICT": "MINOR MANUAL EDIT"
+          },
+          "text": "hey guys future rack here so the whole time I thought Sidemen's producer this unbelievably handsome young man was helping me hide in their video yeah well it turns out he was using me as bait for the Sidemen's video and he was about to make going undetected for another 15 minutes a hundred times harder boys before you begin I'm surprised hiding somewhere in the What did they just say? You've not got to go and find them. What the freak? Wait, I think it is by the way? Is it Eric? Is Eric guarding in the house?",
+          "clip_id": "c001",
+          "start": 88.44,
+          "end": 124.04
+        },
+        {
+          "label": "c02",
+          "path": "C:\\Users\\John Lloyd\\Desktop\\NoClip\\.e2e\\artifacts\\real-video\\real-golden_test_vi-fgmppsb9\\output\\p20261023070541-f11a85\\r-20261023150703-c002.mp4",
+          "info": {
+            "duration_s": 13.933333,
+            "size_bytes": 5560506,
+            "width": 1080,
+            "height": 1920,
+            "video_codec": "h264",
+            "audio_codec": "aac",
+            "audio_channels": 2
+          },
+          "issues": [
+            {
+              "kind": "subject_tiny",
+              "detail": "2/4 samples have a tiny face",
+              "severe": false
+            }
+          ],
+          "frames": [
+            {
+              "t": 0.28,
+              "fraction": 0.02,
+              "sharpness": 665.95,
+              "faces": 3,
+              "face": {
+                "x0": 0.5325,
+                "y0": 0.436,
+                "x1": 0.5648,
+                "y1": 0.4599,
+                "cx": 0.5486,
+                "cy": 0.4479,
+                "w": 0.0323,
+                "h": 0.0239
+              },
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 47.7,
+              "luma_std": 51.5
+            },
+            {
+              "t": 3.48,
+              "fraction": 0.25,
+              "sharpness": 846.39,
+              "faces": 3,
+              "face": {
+                "x0": 0.8713,
+                "y0": 0.4249,
+                "x1": 0.9103,
+                "y1": 0.4516,
+                "cx": 0.8908,
+                "cy": 0.4382,
+                "w": 0.039,
+                "h": 0.0266
+              },
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 91.7,
+              "luma_std": 68.0
+            },
+            {
+              "t": 6.97,
+              "fraction": 0.5,
+              "sharpness": 564.46,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 55.7,
+              "luma_std": 46.5
+            },
+            {
+              "t": 10.45,
+              "fraction": 0.75,
+              "sharpness": 285.67,
+              "faces": 1,
+              "face": {
+                "x0": 0.2603,
+                "y0": 0.3272,
+                "x1": 0.6214,
+                "y1": 0.6354,
+                "cx": 0.4409,
+                "cy": 0.4813,
+                "w": 0.3611,
+                "h": 0.3081
+              },
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 5.0,
+              "luma_std": 15.6
+            },
+            {
+              "t": 13.65,
+              "fraction": 0.98,
+              "sharpness": 684.67,
+              "faces": 1,
+              "face": {
+                "x0": 0.5398,
+                "y0": 0.3844,
+                "x1": 0.6472,
+                "y1": 0.4773,
+                "cx": 0.5935,
+                "cy": 0.4308,
+                "w": 0.1073,
+                "h": 0.0929
+              },
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 87.9,
+              "luma_std": 84.6
+            }
+          ],
+          "score": {},
+          "faces_found": 4,
+          "camera": {
+            "cx_series": [
+              0.5486,
+              0.8908,
+              0.4409,
+              0.5935
+            ],
+            "max_step": 0.45,
+            "reversals": 2
+          },
+          "frozen_diff": 17.02,
+          "captions_seen": 5,
+          "caption_events": 8,
+          "upscale_factor": 1.69,
+          "sharpness_values": [
+            665.95,
+            846.39,
+            564.46,
+            285.67,
+            684.67
+          ],
+          "sharpness_median": 665.95,
+          "audio": {
+            "integrated_lufs": -14.5,
+            "true_peak_dbfs": -2.8,
+            "lra": 1.5
+          },
+          "edit": {
+            "keep": [
+              [
+                118.86,
+                121.16
+              ],
+              [
+                121.76,
+                124.22
+              ],
+              [
+                135.34,
+                144.54
+              ]
+            ],
+            "cuts": 2,
+            "removed_s": 11.72,
+            "applied": true,
+            "expected_s": 13.96,
+            "actual_s": 13.93
+          },
+          "qc": {
+            "passed": true,
+            "summary": "1080x1920, 13.9s, 5430 KB",
+            "issues": [],
+            "hard_failures": [],
+            "duration_s": 13.933,
+            "width": 1080,
+            "height": 1920,
+            "size_bytes": 5560506,
+            "audio": {
+              "present": true,
+              "checked": true,
+              "codec": "aac",
+              "duration_s": null
+            },
+            "decode_errors": 0,
+            "captions": {
+              "enabled": true,
+              "events": 8,
+              "layout": {
+                "checked": true,
+                "events": 8,
+                "issues": [],
+                "hard_failures": [],
+                "samples": [
+                  {
+                    "t": 1.06,
+                    "box": [
+                      356,
+                      1560,
+                      370,
+                      100
+                    ],
+                    "text": "Wait, I think\\Nit is by the way?"
+                  },
+                  {
+                    "t": 3.91,
+                    "box": [
+                      360,
+                      1560,
+                      360,
+                      92
+                    ],
+                    "text": "Is Eric guarding\\Nin the house?"
+                  },
+                  {
+                    "t": 9.87,
+                    "box": [
+                      282,
+                      1614,
+                      514,
+                      46
+                    ],
+                    "text": "They wanted my head."
+                  },
+                  {
+                    "t": 13.03,
+                    "box": [
+                      240,
+                      1560,
+                      600,
+                      92
+                    ],
+                    "text": "the background of a video\\Nfor hours mate. Eric!"
+                  }
+                ]
+              }
+            },
+            "frames": {
+              "checked": true,
+              "samples": [
+                {
+                  "mean": 37.3,
+                  "std": 47.6,
+                  "faces": 1,
+                  "face_cx": 0.483
+                },
+                {
+                  "mean": 53.6,
+                  "std": 46.6,
+                  "faces": 0
+                },
+                {
+                  "mean": 105.9,
+                  "std": 60.9,
+                  "faces": 0
+                }
+              ],
+              "face_frames": 1,
+              "cropped_frames": 0
+            },
+            "edit": {
+              "keep": [
+                [
+                  118.86,
+                  121.16
+                ],
+                [
+                  121.76,
+                  124.22
+                ],
+                [
+                  135.34,
+                  144.54
+                ]
+              ],
+              "cuts": 2,
+              "removed_s": 11.72,
+              "applied": true,
+              "reasons": [
+                "2 pause/filler cut(s)"
+              ]
+            }
+          },
+          "reframe_mode": "fit",
+          "track_points": 0,
+          "scores": {
+            "HOOK": 5.8,
+            "CONTEXT": 8.4,
+            "BOUNDARIES": 10.0,
+            "PACING": 3.0,
+            "FRAMING": 5.5,
+            "CAPTIONS": 10.0,
+            "AUDIO": 9.4,
+            "VISUAL": 10.0,
+            "NATURALNESS": 8.0,
+            "OVERALL": 7.7,
+            "VERDICT": "NEEDS REVIEW"
+          },
+          "text": "Wait, I think it is by the way? Is it Eric? Is Eric guarding in the house? These guys were on a witch hunt. Eric, we're coming! They wanted my head. He's the only guy that's been dying in the background of a video for hours mate. Eric!",
+          "clip_id": "c002",
+          "start": 118.86,
+          "end": 144.54
+        },
+        {
+          "label": "c03",
+          "path": "C:\\Users\\John Lloyd\\Desktop\\NoClip\\.e2e\\artifacts\\real-video\\real-golden_test_vi-fgmppsb9\\output\\p20261023070541-f11a85\\r-20261023150722-c003.mp4",
+          "info": {
+            "duration_s": 16.333333,
+            "size_bytes": 4893840,
+            "width": 1080,
+            "height": 1920,
+            "video_codec": "h264",
+            "audio_codec": "aac",
+            "audio_channels": 2
+          },
+          "issues": [
+            {
+              "kind": "subject_tiny",
+              "detail": "2/4 samples have a tiny face",
+              "severe": false
+            }
+          ],
+          "frames": [
+            {
+              "t": 0.33,
+              "fraction": 0.02,
+              "sharpness": 870.99,
+              "faces": 1,
+              "face": {
+                "x0": 0.5664,
+                "y0": 0.3862,
+                "x1": 0.6091,
+                "y1": 0.4265,
+                "cx": 0.5878,
+                "cy": 0.4064,
+                "w": 0.0427,
+                "h": 0.0403
+              },
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 32.4,
+              "luma_std": 44.2
+            },
+            {
+              "t": 4.08,
+              "fraction": 0.25,
+              "sharpness": 598.53,
+              "faces": 2,
+              "face": {
+                "x0": 0.6523,
+                "y0": 0.4337,
+                "x1": 0.7391,
+                "y1": 0.4936,
+                "cx": 0.6957,
+                "cy": 0.4636,
+                "w": 0.0868,
+                "h": 0.0599
+              },
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 36.8,
+              "luma_std": 47.8
+            },
+            {
+              "t": 8.17,
+              "fraction": 0.5,
+              "sharpness": 268.73,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 77.8,
+              "luma_std": 53.1
+            },
+            {
+              "t": 12.25,
+              "fraction": 0.75,
+              "sharpness": 700.63,
+              "faces": 4,
+              "face": {
+                "x0": 0.701,
+                "y0": 0.3803,
+                "x1": 0.9014,
+                "y1": 0.522,
+                "cx": 0.8012,
+                "cy": 0.4512,
+                "w": 0.2004,
+                "h": 0.1417
+              },
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 91.6,
+              "luma_std": 93.0
+            },
+            {
+              "t": 16.01,
+              "fraction": 0.98,
+              "sharpness": 443.54,
+              "faces": 3,
+              "face": {
+                "x0": 0.6989,
+                "y0": 0.3818,
+                "x1": 0.8984,
+                "y1": 0.5206,
+                "cx": 0.7987,
+                "cy": 0.4512,
+                "w": 0.1995,
+                "h": 0.1388
+              },
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 90.5,
+              "luma_std": 92.8
+            }
+          ],
+          "score": {},
+          "faces_found": 4,
+          "camera": {
+            "cx_series": [
+              0.5878,
+              0.6957,
+              0.8012,
+              0.7987
+            ],
+            "max_step": 0.108,
+            "reversals": 1
+          },
+          "frozen_diff": 2.2,
+          "captions_seen": 5,
+          "caption_events": 10,
+          "upscale_factor": 1.69,
+          "sharpness_values": [
+            870.99,
+            598.53,
+            268.73,
+            700.63,
+            443.54
+          ],
+          "sharpness_median": 598.53,
+          "audio": {
+            "integrated_lufs": -14.0,
+            "true_peak_dbfs": -2.8,
+            "lra": 2.9
+          },
+          "edit": {
+            "keep": [
+              [
+                11.96,
+                13.0
+              ],
+              [
+                21.15,
+                23.65
+              ],
+              [
+                23.95,
+                27.69
+              ],
+              [
+                30.66,
+                33.22
+              ],
+              [
+                35.62,
+                36.92
+              ],
+              [
+                38.9,
+                44.06
+              ]
+            ],
+            "cuts": 5,
+            "removed_s": 15.8,
+            "applied": true,
+            "expected_s": 16.3,
+            "actual_s": 16.33
+          },
+          "qc": {
+            "passed": true,
+            "summary": "1080x1920, 16.3s, 4779 KB",
+            "issues": [],
+            "hard_failures": [],
+            "duration_s": 16.333,
+            "width": 1080,
+            "height": 1920,
+            "size_bytes": 4893840,
+            "audio": {
+              "present": true,
+              "checked": true,
+              "codec": "aac",
+              "duration_s": null
+            },
+            "decode_errors": 0,
+            "captions": {
+              "enabled": true,
+              "events": 10,
+              "layout": {
+                "checked": true,
+                "events": 10,
+                "issues": [],
+                "hard_failures": [],
+                "samples": [
+                  {
+                    "t": 1.3,
+                    "box": [
+                      190,
+                      1560,
+                      700,
+                      100
+                    ],
+                    "text": "Now we're at 40 walking paths,\\Nme to go"
+                  },
+                  {
+                    "t": 5.79,
+                    "box": [
+                      386,
+                      1560,
+                      304,
+                      100
+                    ],
+                    "text": "Yeah, please,\\Nmate, please."
+                  },
+                  {
+                    "t": 12.18,
+                    "box": [
+                      234,
+                      1560,
+                      612,
+                      100
+                    ],
+                    "text": "mansion. They were telling\\Nme that they"
+                  },
+                  {
+                    "t": 15.94,
+                    "box": [
+                      294,
+                      1614,
+                      490,
+                      38
+                    ],
+                    "text": "once a billion dollars."
+                  }
+                ]
+              }
+            },
+            "frames": {
+              "checked": true,
+              "samples": [
+                {
+                  "mean": 71.4,
+                  "std": 54.7,
+                  "faces": 0
+                },
+                {
+                  "mean": 72.8,
+                  "std": 54.3,
+                  "faces": 0
+                },
+                {
+                  "mean": 92.6,
+                  "std": 93.2,
+                  "faces": 4,
+                  "face_cx": 0.317
+                }
+              ],
+              "face_frames": 1,
+              "cropped_frames": 0
+            },
+            "edit": {
+              "keep": [
+                [
+                  11.96,
+                  13.0
+                ],
+                [
+                  21.15,
+                  23.65
+                ],
+                [
+                  23.95,
+                  27.69
+                ],
+                [
+                  30.66,
+                  33.22
+                ],
+                [
+                  35.62,
+                  36.92
+                ],
+                [
+                  38.9,
+                  44.06
+                ]
+              ],
+              "cuts": 5,
+              "removed_s": 15.8,
+              "applied": true,
+              "reasons": [
+                "5 pause/filler cut(s)"
+              ]
+            }
+          },
+          "reframe_mode": "fit",
+          "track_points": 0,
+          "scores": {
+            "HOOK": 4.6,
+            "CONTEXT": 10.0,
+            "BOUNDARIES": 9.0,
+            "PACING": 2.6,
+            "FRAMING": 5.5,
+            "CAPTIONS": 10.0,
+            "AUDIO": 10.0,
+            "VISUAL": 10.0,
+            "NATURALNESS": 6.0,
+            "OVERALL": 7.5,
+            "VERDICT": "NEEDS REVIEW"
+          },
+          "text": "Now we're at 40 walking paths, me to go film some interviews. I'd love to sleep in this room. Yeah, please, mate, please. I know it is hot. It is on random video from the back of mansion. They were telling me that they don't think you can sneak in to the mansion. They're doing a lastly bench once a billion dollars.",
+          "clip_id": "c003",
+          "start": 11.96,
+          "end": 44.06
+        }
+      ],
+      "pipeline": {
+        "clips_found": 95,
+        "rejected_candidates": 92,
+        "overlap_filtered": 91,
+        "selected_count": 3,
+        "rendered": 3,
+        "failed": []
+      }
+    },
+    {
+      "video": "real_irl_two_people_640x360.mp4",
+      "project_id": "p20261023070759-23b07a",
+      "elapsed_s": 481.1,
+      "status": "completed",
+      "clips": [
+        {
+          "label": "c01",
+          "path": "C:\\Users\\John Lloyd\\Desktop\\NoClip\\.e2e\\artifacts\\real-video\\real-real_irl_two_p-30eknvob\\output\\p20261023070759-23b07a\\r-20261023151401-c001.mp4",
+          "info": {
+            "duration_s": 34.233333,
+            "size_bytes": 13210490,
+            "width": 1080,
+            "height": 1920,
+            "video_codec": "h264",
+            "audio_codec": "aac",
+            "audio_channels": 2
+          },
+          "issues": [
+            {
+              "kind": "subject_tiny",
+              "detail": "3/3 samples have a tiny face",
+              "severe": false
+            }
+          ],
+          "frames": [
+            {
+              "t": 0.68,
+              "fraction": 0.02,
+              "sharpness": 623.82,
+              "faces": 2,
+              "face": {
+                "x0": 0.2004,
+                "y0": 0.3958,
+                "x1": 0.2471,
+                "y1": 0.4318,
+                "cx": 0.2237,
+                "cy": 0.4138,
+                "w": 0.0467,
+                "h": 0.0359
+              },
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 56.9,
+              "luma_std": 28.8
+            },
+            {
+              "t": 8.56,
+              "fraction": 0.25,
+              "sharpness": 711.63,
+              "faces": 3,
+              "face": {
+                "x0": 0.7426,
+                "y0": 0.418,
+                "x1": 0.8095,
+                "y1": 0.4643,
+                "cx": 0.776,
+                "cy": 0.4412,
+                "w": 0.0669,
+                "h": 0.0463
+              },
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 66.4,
+              "luma_std": 43.6
+            },
+            {
+              "t": 17.12,
+              "fraction": 0.5,
+              "sharpness": 1749.76,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 120.5,
+              "luma_std": 43.3
+            },
+            {
+              "t": 25.67,
+              "fraction": 0.75,
+              "sharpness": 1964.04,
+              "faces": 2,
+              "face": {
+                "x0": 0.8021,
+                "y0": 0.4549,
+                "x1": 0.8297,
+                "y1": 0.4747,
+                "cx": 0.8159,
+                "cy": 0.4648,
+                "w": 0.0276,
+                "h": 0.0198
+              },
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 112.3,
+              "luma_std": 47.5
+            },
+            {
+              "t": 33.55,
+              "fraction": 0.98,
+              "sharpness": 1766.6,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 108.4,
+              "luma_std": 49.1
+            }
+          ],
+          "score": {},
+          "faces_found": 3,
+          "frozen_diff": 8.49,
+          "captions_seen": 5,
+          "caption_events": 15,
+          "upscale_factor": 1.69,
+          "sharpness_values": [
+            623.82,
+            711.63,
+            1749.76,
+            1964.04,
+            1766.6
+          ],
+          "sharpness_median": 1749.76,
+          "audio": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.7,
+            "lra": 2.9
+          },
+          "edit": {
+            "keep": [
+              [
+                816.26,
+                821.86
+              ],
+              [
+                822.84,
+                851.48
+              ]
+            ],
+            "cuts": 1,
+            "removed_s": 0.98,
+            "applied": true,
+            "expected_s": 34.24,
+            "actual_s": 34.23
+          },
+          "qc": {
+            "passed": true,
+            "summary": "1080x1920, 34.2s, 12900 KB",
+            "issues": [],
+            "hard_failures": [],
+            "duration_s": 34.233,
+            "width": 1080,
+            "height": 1920,
+            "size_bytes": 13210490,
+            "audio": {
+              "present": true,
+              "checked": true,
+              "codec": "aac",
+              "duration_s": null
+            },
+            "decode_errors": 0,
+            "captions": {
+              "enabled": true,
+              "events": 15,
+              "layout": {
+                "checked": true,
+                "events": 15,
+                "issues": [],
+                "hard_failures": [],
+                "samples": [
+                  {
+                    "t": 0.67,
+                    "box": [
+                      276,
+                      1560,
+                      526,
+                      100
+                    ],
+                    "text": "You don't look like one\\Nof my cam -ups."
+                  },
+                  {
+                    "t": 8.94,
+                    "box": [
+                      264,
+                      1560,
+                      552,
+                      100
+                    ],
+                    "text": "and the ten -day\\Ncounter starts right now"
+                  },
+                  {
+                    "t": 17.61,
+                    "box": [
+                      300,
+                      1560,
+                      482,
+                      92
+                    ],
+                    "text": "me to be a believable\\Ncameraman I"
+                  },
+                  {
+                    "t": 32.98,
+                    "box": [
+                      292,
+                      1560,
+                      496,
+                      92
+                    ],
+                    "text": "subscribed every one\\Nmillion subscribers."
+                  }
+                ]
+              }
+            },
+            "frames": {
+              "checked": true,
+              "samples": [
+                {
+                  "mean": 98.7,
+                  "std": 59.4,
+                  "faces": 1,
+                  "face_cx": 0.48
+                },
+                {
+                  "mean": 120.2,
+                  "std": 44.0,
+                  "faces": 0
+                },
+                {
+                  "mean": 85.2,
+                  "std": 60.3,
+                  "faces": 1,
+                  "face_cx": 0.615
+                }
+              ],
+              "face_frames": 2,
+              "cropped_frames": 0
+            },
+            "edit": {
+              "keep": [
+                [
+                  816.26,
+                  821.86
+                ],
+                [
+                  822.84,
+                  851.48
+                ]
+              ],
+              "cuts": 1,
+              "removed_s": 0.98,
+              "applied": true,
+              "reasons": [
+                "1 pause/filler cut(s)"
+              ]
+            }
+          },
+          "reframe_mode": "fit",
+          "track_points": 0,
+          "scores": {
+            "HOOK": 5.6,
+            "CONTEXT": 9.6,
+            "BOUNDARIES": 10.0,
+            "PACING": 9.6,
+            "FRAMING": 3.0,
+            "CAPTIONS": 10.0,
+            "AUDIO": 9.9,
+            "VISUAL": 10.0,
+            "NATURALNESS": 10.0,
+            "OVERALL": 8.3,
+            "VERDICT": "MINOR MANUAL EDIT"
+          },
+          "text": "You don't look like one of my cam -ups. You look like a burglar. Hey, listen, buddy. How many groceries are there that you snuck into? zero okay trust the method and the ten -day counter starts right now John let's get the work I was confident but John wasted no time dragging me out to film Jimmy behind the scenes and for me to be a believable cameraman I unfortunately had to get face -to -face with the beast himself while Jimmy was staring straight at me all I could do was think about if he knew that you Weren't subscribed every one million subscribers.",
+          "clip_id": "c001",
+          "start": 816.26,
+          "end": 851.48
+        },
+        {
+          "label": "c02",
+          "path": "C:\\Users\\John Lloyd\\Desktop\\NoClip\\.e2e\\artifacts\\real-video\\real-real_irl_two_p-30eknvob\\output\\p20261023070759-23b07a\\r-20261023151442-c002.mp4",
+          "info": {
+            "duration_s": 33.6,
+            "size_bytes": 10550526,
+            "width": 1080,
+            "height": 1920,
+            "video_codec": "h264",
+            "audio_codec": "aac",
+            "audio_channels": 2
+          },
+          "issues": [
+            {
+              "kind": "subject_tiny",
+              "detail": "1/1 samples have a tiny face",
+              "severe": false
+            }
+          ],
+          "frames": [
+            {
+              "t": 0.67,
+              "fraction": 0.02,
+              "sharpness": 566.18,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 18.6,
+              "luma_std": 27.9
+            },
+            {
+              "t": 8.4,
+              "fraction": 0.25,
+              "sharpness": 634.62,
+              "faces": 1,
+              "face": {
+                "x0": 0.4682,
+                "y0": 0.4301,
+                "x1": 0.567,
+                "y1": 0.4989,
+                "cx": 0.5176,
+                "cy": 0.4645,
+                "w": 0.0988,
+                "h": 0.0688
+              },
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 49.1,
+              "luma_std": 57.2
+            },
+            {
+              "t": 16.8,
+              "fraction": 0.5,
+              "sharpness": 986.4,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 82.2,
+              "luma_std": 47.3
+            },
+            {
+              "t": 25.2,
+              "fraction": 0.75,
+              "sharpness": 56.59,
+              "faces": 0,
+              "face": null,
+              "caption": false,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 78.4,
+              "luma_std": 55.0
+            },
+            {
+              "t": 32.93,
+              "fraction": 0.98,
+              "sharpness": 880.54,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 86.7,
+              "luma_std": 55.3
+            }
+          ],
+          "score": {},
+          "faces_found": 1,
+          "frozen_diff": 3.3,
+          "captions_seen": 4,
+          "caption_events": 16,
+          "upscale_factor": 1.69,
+          "sharpness_values": [
+            566.18,
+            634.62,
+            986.4,
+            56.59,
+            880.54
+          ],
+          "sharpness_median": 634.62,
+          "audio": {
+            "integrated_lufs": -14.0,
+            "true_peak_dbfs": -1.9,
+            "lra": 1.8
+          },
+          "edit": {
+            "keep": [
+              [
+                382.98,
+                408.18
+              ],
+              [
+                410.06,
+                412.82
+              ],
+              [
+                413.86,
+                419.48
+              ]
+            ],
+            "cuts": 2,
+            "removed_s": 2.92,
+            "applied": true,
+            "expected_s": 33.58,
+            "actual_s": 33.6
+          },
+          "qc": {
+            "passed": true,
+            "summary": "1080x1920, 33.6s, 10303 KB",
+            "issues": [],
+            "hard_failures": [],
+            "duration_s": 33.6,
+            "width": 1080,
+            "height": 1920,
+            "size_bytes": 10550526,
+            "audio": {
+              "present": true,
+              "checked": true,
+              "codec": "aac",
+              "duration_s": null
+            },
+            "decode_errors": 0,
+            "captions": {
+              "enabled": true,
+              "events": 16,
+              "layout": {
+                "checked": true,
+                "events": 16,
+                "issues": [],
+                "hard_failures": [],
+                "samples": [
+                  {
+                    "t": 1.08,
+                    "box": [
+                      298,
+                      1560,
+                      486,
+                      92
+                    ],
+                    "text": "Guys, this is not how\\NI wanted to start."
+                  },
+                  {
+                    "t": 12.02,
+                    "box": [
+                      292,
+                      1560,
+                      492,
+                      92
+                    ],
+                    "text": "video called I Cooked\\NYouTubers Their"
+                  },
+                  {
+                    "t": 21.94,
+                    "box": [
+                      232,
+                      1560,
+                      616,
+                      100
+                    ],
+                    "text": "kitchen set,\\Nso I came up with the most"
+                  },
+                  {
+                    "t": 32.72,
+                    "box": [
+                      378,
+                      1560,
+                      324,
+                      92
+                    ],
+                    "text": "display on top\\Nof the shelf."
+                  }
+                ]
+              }
+            },
+            "frames": {
+              "checked": true,
+              "samples": [
+                {
+                  "mean": 82.9,
+                  "std": 86.3,
+                  "faces": 1,
+                  "face_cx": 0.465
+                },
+                {
+                  "mean": 79.3,
+                  "std": 50.1,
+                  "faces": 0
+                },
+                {
+                  "mean": 59.6,
+                  "std": 53.6,
+                  "faces": 1,
+                  "face_cx": 0.706
+                }
+              ],
+              "face_frames": 2,
+              "cropped_frames": 0
+            },
+            "edit": {
+              "keep": [
+                [
+                  382.98,
+                  408.18
+                ],
+                [
+                  410.06,
+                  412.82
+                ],
+                [
+                  413.86,
+                  419.48
+                ]
+              ],
+              "cuts": 2,
+              "removed_s": 2.92,
+              "applied": true,
+              "reasons": [
+                "2 pause/filler cut(s)"
+              ]
+            }
+          },
+          "reframe_mode": "fit",
+          "track_points": 0,
+          "scores": {
+            "HOOK": 5.6,
+            "CONTEXT": 8.4,
+            "BOUNDARIES": 10.0,
+            "PACING": 8.8,
+            "FRAMING": 6.0,
+            "CAPTIONS": 10.0,
+            "AUDIO": 10.0,
+            "VISUAL": 10.0,
+            "NATURALNESS": 10.0,
+            "OVERALL": 8.5,
+            "VERDICT": "MINOR MANUAL EDIT"
+          },
+          "text": "Guys, this is not how I wanted to start. And if I had any chance of proving Jimmy wrong, I was gonna have to clap back hard. My next victim is Nick DiGiovanni. He's not here yet, but he's filming a video called I Cooked YouTubers Their Last Meal right here in this studio. Now, if you don't know, Nick is YouTube's most popular chef. He films all of his videos inside this kitchen set, so I came up with the most genius disguise to blend writing. Because Nick's a chef and I'm food. I also had Nick's crew in on the mission and they helped me install a custom display on top of the shelf.",
+          "clip_id": "c002",
+          "start": 382.98,
+          "end": 419.48
+        },
+        {
+          "label": "c03",
+          "path": "C:\\Users\\John Lloyd\\Desktop\\NoClip\\.e2e\\artifacts\\real-video\\real-real_irl_two_p-30eknvob\\output\\p20261023070759-23b07a\\r-20261023151523-c003.mp4",
+          "info": {
+            "duration_s": 29.133333,
+            "size_bytes": 12246883,
+            "width": 1080,
+            "height": 1920,
+            "video_codec": "h264",
+            "audio_codec": "aac",
+            "audio_channels": 2
+          },
+          "issues": [
+            {
+              "kind": "subject_tiny",
+              "detail": "1/1 samples have a tiny face",
+              "severe": false
+            }
+          ],
+          "frames": [
+            {
+              "t": 0.58,
+              "fraction": 0.02,
+              "sharpness": 1084.08,
+              "faces": 1,
+              "face": {
+                "x0": 0.4918,
+                "y0": 0.3794,
+                "x1": 0.5707,
+                "y1": 0.4363,
+                "cx": 0.5313,
+                "cy": 0.4079,
+                "w": 0.0789,
+                "h": 0.0569
+              },
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 130.9,
+              "luma_std": 88.1
+            },
+            {
+              "t": 7.28,
+              "fraction": 0.25,
+              "sharpness": 955.65,
+              "faces": 0,
+              "face": null,
+              "caption": false,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 120.2,
+              "luma_std": 49.5
+            },
+            {
+              "t": 14.57,
+              "fraction": 0.5,
+              "sharpness": 708.39,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 96.6,
+              "luma_std": 43.6
+            },
+            {
+              "t": 21.85,
+              "fraction": 0.75,
+              "sharpness": 394.23,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 28.7,
+              "luma_std": 38.2
+            },
+            {
+              "t": 28.55,
+              "fraction": 0.98,
+              "sharpness": 1507.09,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 123.1,
+              "luma_std": 43.6
+            }
+          ],
+          "score": {},
+          "faces_found": 1,
+          "frozen_diff": 8.44,
+          "captions_seen": 4,
+          "caption_events": 15,
+          "upscale_factor": 1.69,
+          "sharpness_values": [
+            1084.08,
+            955.65,
+            708.39,
+            394.23,
+            1507.09
+          ],
+          "sharpness_median": 955.65,
+          "audio": {
+            "integrated_lufs": -14.5,
+            "true_peak_dbfs": -2.1,
+            "lra": 2.9
+          },
+          "edit": {
+            "keep": [
+              [
+                956.7,
+                969.18
+              ],
+              [
+                973.94,
+                990.6
+              ]
+            ],
+            "cuts": 1,
+            "removed_s": 4.76,
+            "applied": true,
+            "expected_s": 29.14,
+            "actual_s": 29.13
+          },
+          "qc": {
+            "passed": true,
+            "summary": "1080x1920, 29.1s, 11959 KB",
+            "issues": [],
+            "hard_failures": [],
+            "duration_s": 29.133,
+            "width": 1080,
+            "height": 1920,
+            "size_bytes": 12246883,
+            "audio": {
+              "present": true,
+              "checked": true,
+              "codec": "aac",
+              "duration_s": null
+            },
+            "decode_errors": 0,
+            "captions": {
+              "enabled": true,
+              "events": 15,
+              "layout": {
+                "checked": true,
+                "events": 15,
+                "issues": [],
+                "hard_failures": [],
+                "samples": [
+                  {
+                    "t": 1.11,
+                    "box": [
+                      258,
+                      1560,
+                      564,
+                      92
+                    ],
+                    "text": "I love you,\\Nman I think I have like 10"
+                  },
+                  {
+                    "t": 9.97,
+                    "box": [
+                      268,
+                      1560,
+                      548,
+                      92
+                    ],
+                    "text": "Beast busy on the other\\Nside of the"
+                  },
+                  {
+                    "t": 18.15,
+                    "box": [
+                      276,
+                      1560,
+                      528,
+                      100
+                    ],
+                    "text": "minutes still\\Nremaining I was able to"
+                  },
+                  {
+                    "t": 28.45,
+                    "box": [
+                      356,
+                      1614,
+                      368,
+                      44
+                    ],
+                    "text": "I mean, I mean..."
+                  }
+                ]
+              }
+            },
+            "frames": {
+              "checked": true,
+              "samples": [
+                {
+                  "mean": 51.6,
+                  "std": 59.0,
+                  "faces": 0
+                },
+                {
+                  "mean": 90.2,
+                  "std": 48.2,
+                  "faces": 0
+                },
+                {
+                  "mean": 111.6,
+                  "std": 52.9,
+                  "faces": 0
+                }
+              ],
+              "face_frames": 0,
+              "cropped_frames": 0
+            },
+            "edit": {
+              "keep": [
+                [
+                  956.7,
+                  969.18
+                ],
+                [
+                  973.94,
+                  990.6
+                ]
+              ],
+              "cuts": 1,
+              "removed_s": 4.76,
+              "applied": true,
+              "reasons": [
+                "1 pause/filler cut(s)"
+              ]
+            }
+          },
+          "reframe_mode": "fit",
+          "track_points": 0,
+          "scores": {
+            "HOOK": 5.2,
+            "CONTEXT": 10.0,
+            "BOUNDARIES": 10.0,
+            "PACING": 7.8,
+            "FRAMING": 6.0,
+            "CAPTIONS": 10.0,
+            "AUDIO": 9.4,
+            "VISUAL": 10.0,
+            "NATURALNESS": 10.0,
+            "OVERALL": 8.5,
+            "VERDICT": "MINOR MANUAL EDIT"
+          },
+          "text": "I love you, man I think I have like 10 hours to go and this point is mine The contestants were like right on the other side of glass. All while Juan was keeping Mr. Beast busy on the other side of the store. Oh, this is for my birthday? That distraction came in unbelievably clutched because with nine hours and 45 minutes still remaining I was able to barely make it into my hiding spot right before Mr. Beast walked by. Oh my gosh, oh my gosh, oh my gosh! I mean, I mean, I mean...",
+          "clip_id": "c003",
+          "start": 956.7,
+          "end": 990.6
+        }
+      ],
+      "pipeline": {
+        "clips_found": 490,
+        "rejected_candidates": 464,
+        "overlap_filtered": 454,
+        "selected_count": 3,
+        "rendered": 3,
+        "failed": []
+      }
+    },
+    {
+      "video": "real_cartoon_640x320.mp4",
+      "project_id": "p20261023071618-8c89e5",
+      "elapsed_s": 502.3,
+      "status": "completed",
+      "clips": [
+        {
+          "label": "c01",
+          "path": "C:\\Users\\John Lloyd\\Desktop\\NoClip\\.e2e\\artifacts\\real-video\\real-real_cartoon_6-7h80zwg5\\output\\p20261023071618-8c89e5\\r-20261023152253-c001.mp4",
+          "info": {
+            "duration_s": 32.233333,
+            "size_bytes": 9070663,
+            "width": 1080,
+            "height": 1920,
+            "video_codec": "h264",
+            "audio_codec": "aac",
+            "audio_channels": 2
+          },
+          "issues": [],
+          "frames": [
+            {
+              "t": 0.64,
+              "fraction": 0.02,
+              "sharpness": 1318.87,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 65.4,
+              "luma_std": 58.0
+            },
+            {
+              "t": 8.06,
+              "fraction": 0.25,
+              "sharpness": 1607.2,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 128.4,
+              "luma_std": 52.1
+            },
+            {
+              "t": 16.12,
+              "fraction": 0.5,
+              "sharpness": 374.61,
+              "faces": 1,
+              "face": {
+                "x0": 0.5322,
+                "y0": 0.5402,
+                "x1": 0.7317,
+                "y1": 0.6715,
+                "cx": 0.6319,
+                "cy": 0.6058,
+                "w": 0.1995,
+                "h": 0.1313
+              },
+              "caption": false,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 91.1,
+              "luma_std": 86.4
+            },
+            {
+              "t": 24.17,
+              "fraction": 0.75,
+              "sharpness": 946.79,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 65.3,
+              "luma_std": 54.2
+            },
+            {
+              "t": 31.59,
+              "fraction": 0.98,
+              "sharpness": 1549.55,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 107.9,
+              "luma_std": 72.7
+            }
+          ],
+          "score": {},
+          "faces_found": 1,
+          "frozen_diff": 29.68,
+          "captions_seen": 4,
+          "caption_events": 16,
+          "upscale_factor": 1.69,
+          "sharpness_values": [
+            1318.87,
+            1607.2,
+            374.61,
+            946.79,
+            1549.55
+          ],
+          "sharpness_median": 1318.87,
+          "audio": {
+            "integrated_lufs": -14.1,
+            "true_peak_dbfs": -1.0,
+            "lra": 2.0
+          },
+          "edit": {
+            "keep": [
+              [
+                316.37,
+                321.37
+              ],
+              [
+                321.67,
+                348.93
+              ]
+            ],
+            "cuts": 1,
+            "removed_s": 0.3,
+            "applied": true,
+            "expected_s": 32.26,
+            "actual_s": 32.23
+          },
+          "qc": {
+            "passed": true,
+            "summary": "1080x1920, 32.2s, 8858 KB",
+            "issues": [],
+            "hard_failures": [],
+            "duration_s": 32.233,
+            "width": 1080,
+            "height": 1920,
+            "size_bytes": 9070663,
+            "audio": {
+              "present": true,
+              "checked": true,
+              "codec": "aac",
+              "duration_s": null
+            },
+            "decode_errors": 0,
+            "captions": {
+              "enabled": true,
+              "events": 16,
+              "layout": {
+                "checked": true,
+                "events": 16,
+                "issues": [],
+                "hard_failures": [],
+                "samples": [
+                  {
+                    "t": 1.22,
+                    "box": [
+                      294,
+                      1560,
+                      490,
+                      92
+                    ],
+                    "text": "Who actually decides\\Nwhat's best for the"
+                  },
+                  {
+                    "t": 11.95,
+                    "box": [
+                      282,
+                      1560,
+                      514,
+                      100
+                    ],
+                    "text": "things. There were too\\Nmany elections,"
+                  },
+                  {
+                    "t": 21.39,
+                    "box": [
+                      318,
+                      1560,
+                      444,
+                      100
+                    ],
+                    "text": "take control and fix\\Neverything quickly."
+                  },
+                  {
+                    "t": 31.83,
+                    "box": [
+                      386,
+                      1614,
+                      304,
+                      46
+                    ],
+                    "text": "the fine print."
+                  }
+                ]
+              }
+            },
+            "frames": {
+              "checked": true,
+              "samples": [
+                {
+                  "mean": 117.7,
+                  "std": 51.0,
+                  "faces": 0
+                },
+                {
+                  "mean": 90.2,
+                  "std": 86.8,
+                  "faces": 0
+                },
+                {
+                  "mean": 64.3,
+                  "std": 54.7,
+                  "faces": 0
+                }
+              ],
+              "face_frames": 0,
+              "cropped_frames": 0
+            },
+            "edit": {
+              "keep": [
+                [
+                  316.37,
+                  321.37
+                ],
+                [
+                  321.67,
+                  348.93
+                ]
+              ],
+              "cuts": 1,
+              "removed_s": 0.3,
+              "applied": true,
+              "reasons": [
+                "1 pause/filler cut(s)"
+              ]
+            }
+          },
+          "reframe_mode": "fit",
+          "track_points": 0,
+          "scores": {
+            "HOOK": 8.4,
+            "CONTEXT": 8.4,
+            "BOUNDARIES": 10.0,
+            "PACING": 9.7,
+            "FRAMING": 8.0,
+            "CAPTIONS": 10.0,
+            "AUDIO": 9.9,
+            "VISUAL": 10.0,
+            "NATURALNESS": 10.0,
+            "OVERALL": 9.2,
+            "VERDICT": "PUBLISH READY"
+          },
+          "text": "Who actually decides what's best for the nation? Yeah, this guy. Fascists believed democracy was weak because politicians spent too much time debating things instead of actually doing things. There were too many elections, too many parties and too many old dudes yelling in parliament. Instead fascism believed the country needed one strong leader who could just take control and fix everything quickly. So far fascism doesn't seem too bad. If anything it seems like calling someone a fascist might actually be a compliment. But that's because you're not looking at the fine print.",
+          "clip_id": "c001",
+          "start": 316.37,
+          "end": 348.93
+        },
+        {
+          "label": "c02",
+          "path": "C:\\Users\\John Lloyd\\Desktop\\NoClip\\.e2e\\artifacts\\real-video\\real-real_cartoon_6-7h80zwg5\\output\\p20261023071618-8c89e5\\r-20261023152337-c002.mp4",
+          "info": {
+            "duration_s": 32.3,
+            "size_bytes": 12134418,
+            "width": 1080,
+            "height": 1920,
+            "video_codec": "h264",
+            "audio_codec": "aac",
+            "audio_channels": 2
+          },
+          "issues": [],
+          "frames": [
+            {
+              "t": 0.65,
+              "fraction": 0.02,
+              "sharpness": 52.19,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 97.9,
+              "luma_std": 68.3
+            },
+            {
+              "t": 8.07,
+              "fraction": 0.25,
+              "sharpness": 689.14,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 94.3,
+              "luma_std": 62.2
+            },
+            {
+              "t": 16.15,
+              "fraction": 0.5,
+              "sharpness": 696.74,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 150.6,
+              "luma_std": 46.7
+            },
+            {
+              "t": 24.22,
+              "fraction": 0.75,
+              "sharpness": 614.45,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 83.6,
+              "luma_std": 65.5
+            },
+            {
+              "t": 31.65,
+              "fraction": 0.98,
+              "sharpness": 566.61,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 89.2,
+              "luma_std": 68.2
+            }
+          ],
+          "score": {},
+          "faces_found": 0,
+          "frozen_diff": 1.18,
+          "captions_seen": 5,
+          "caption_events": 17,
+          "upscale_factor": 6.0,
+          "sharpness_values": [
+            52.19,
+            689.14,
+            696.74,
+            614.45,
+            566.61
+          ],
+          "sharpness_median": 614.45,
+          "audio": {
+            "integrated_lufs": -14.2,
+            "true_peak_dbfs": -1.2,
+            "lra": 2.8
+          },
+          "edit": {
+            "keep": [
+              [
+                585.32,
+                586.14
+              ],
+              [
+                588.5,
+                596.82
+              ],
+              [
+                597.22,
+                620.36
+              ]
+            ],
+            "cuts": 2,
+            "removed_s": 2.76,
+            "applied": true,
+            "expected_s": 32.28,
+            "actual_s": 32.3
+          },
+          "qc": {
+            "passed": true,
+            "summary": "1080x1920, 32.3s, 11850 KB",
+            "issues": [],
+            "hard_failures": [],
+            "duration_s": 32.3,
+            "width": 1080,
+            "height": 1920,
+            "size_bytes": 12134418,
+            "audio": {
+              "present": true,
+              "checked": true,
+              "codec": "aac",
+              "duration_s": null
+            },
+            "decode_errors": 0,
+            "captions": {
+              "enabled": true,
+              "events": 17,
+              "layout": {
+                "checked": true,
+                "events": 17,
+                "issues": [],
+                "hard_failures": [],
+                "samples": [
+                  {
+                    "t": 0.32,
+                    "box": [
+                      344,
+                      1614,
+                      390,
+                      46
+                    ],
+                    "text": "What's your hat?"
+                  },
+                  {
+                    "t": 9.22,
+                    "box": [
+                      222,
+                      1560,
+                      634,
+                      92
+                    ],
+                    "text": "explained fascism? Perfect,\\Nthat saves me"
+                  },
+                  {
+                    "t": 19.63,
+                    "box": [
+                      346,
+                      1560,
+                      386,
+                      92
+                    ],
+                    "text": "they were losers\\Nthat felt like ultra"
+                  },
+                  {
+                    "t": 30.82,
+                    "box": [
+                      320,
+                      1560,
+                      440,
+                      100
+                    ],
+                    "text": "5 -10 trillion dollars\\Nin today's money."
+                  }
+                ]
+              }
+            },
+            "frames": {
+              "checked": true,
+              "samples": [
+                {
+                  "mean": 89.5,
+                  "std": 67.6,
+                  "faces": 0
+                },
+                {
+                  "mean": 156.9,
+                  "std": 69.8,
+                  "faces": 0
+                },
+                {
+                  "mean": 84.2,
+                  "std": 67.1,
+                  "faces": 0
+                }
+              ],
+              "face_frames": 0,
+              "cropped_frames": 0
+            },
+            "edit": {
+              "keep": [
+                [
+                  585.32,
+                  586.14
+                ],
+                [
+                  588.5,
+                  596.82
+                ],
+                [
+                  597.22,
+                  620.36
+                ]
+              ],
+              "cuts": 2,
+              "removed_s": 2.76,
+              "applied": true,
+              "reasons": [
+                "2 pause/filler cut(s)"
+              ]
+            }
+          },
+          "reframe_mode": "auto",
+          "track_points": 40,
+          "scores": {
+            "HOOK": 8.4,
+            "CONTEXT": 7.8,
+            "BOUNDARIES": 10.0,
+            "PACING": 8.5,
+            "FRAMING": 3.0,
+            "CAPTIONS": 10.0,
+            "AUDIO": 9.8,
+            "VISUAL": 6.0,
+            "NATURALNESS": 10.0,
+            "OVERALL": 7.9,
+            "VERDICT": "NEEDS REVIEW"
+          },
+          "text": "What's your hat? Do hoont? Well, this is awkward. My name is Beer Oliver, and let me guess, the Italian guy already explained fascism? Perfect, that saves me like 5 pages of dialogue. Anyway, Germany was basically having the same problem as Italy. But instead of being winners that felt like losers, they were losers that felt like ultra losers. Unlike Italy, Germany wasn't upset because they didn't get enough, they were upset because they got stuck with the biggest bill imaginable, roughly 5 -10 trillion dollars in today's money.",
+          "clip_id": "c002",
+          "start": 585.32,
+          "end": 620.36
+        },
+        {
+          "label": "c03",
+          "path": "C:\\Users\\John Lloyd\\Desktop\\NoClip\\.e2e\\artifacts\\real-video\\real-real_cartoon_6-7h80zwg5\\output\\p20261023071618-8c89e5\\r-20261023152356-c003.mp4",
+          "info": {
+            "duration_s": 33.5,
+            "size_bytes": 8806126,
+            "width": 1080,
+            "height": 1920,
+            "video_codec": "h264",
+            "audio_codec": "aac",
+            "audio_channels": 2
+          },
+          "issues": [],
+          "frames": [
+            {
+              "t": 0.67,
+              "fraction": 0.02,
+              "sharpness": 829.99,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 141.5,
+              "luma_std": 63.8
+            },
+            {
+              "t": 8.38,
+              "fraction": 0.25,
+              "sharpness": 1132.01,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 113.6,
+              "luma_std": 85.8
+            },
+            {
+              "t": 16.75,
+              "fraction": 0.5,
+              "sharpness": 943.66,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 127.7,
+              "luma_std": 40.3
+            },
+            {
+              "t": 25.12,
+              "fraction": 0.75,
+              "sharpness": 1050.35,
+              "faces": 2,
+              "face": {
+                "x0": 0.0285,
+                "y0": 0.2038,
+                "x1": 0.1779,
+                "y1": 0.2952,
+                "cx": 0.1032,
+                "cy": 0.2495,
+                "w": 0.1494,
+                "h": 0.0914
+              },
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 111.4,
+              "luma_std": 49.9
+            },
+            {
+              "t": 32.83,
+              "fraction": 0.98,
+              "sharpness": 748.29,
+              "faces": 0,
+              "face": null,
+              "caption": true,
+              "borders": {
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0,
+                "bottom": 0.0
+              },
+              "mean_luma": 76.6,
+              "luma_std": 57.7
+            }
+          ],
+          "score": {},
+          "faces_found": 1,
+          "frozen_diff": 2.37,
+          "captions_seen": 5,
+          "caption_events": 18,
+          "upscale_factor": 1.69,
+          "sharpness_values": [
+            829.99,
+            1132.01,
+            943.66,
+            1050.35,
+            748.29
+          ],
+          "sharpness_median": 943.66,
+          "audio": {
+            "integrated_lufs": -14.7,
+            "true_peak_dbfs": -1.4,
+            "lra": 2.9
+          },
+          "edit": {
+            "keep": [
+              [
+                54.88,
+                58.0
+              ],
+              [
+                59.99,
+                83.57
+              ],
+              [
+                83.93,
+                90.67
+              ]
+            ],
+            "cuts": 2,
+            "removed_s": 2.35,
+            "applied": true,
+            "expected_s": 33.44,
+            "actual_s": 33.5
+          },
+          "qc": {
+            "passed": true,
+            "summary": "1080x1920, 33.5s, 8599 KB",
+            "issues": [],
+            "hard_failures": [],
+            "duration_s": 33.5,
+            "width": 1080,
+            "height": 1920,
+            "size_bytes": 8806126,
+            "audio": {
+              "present": true,
+              "checked": true,
+              "codec": "aac",
+              "duration_s": null
+            },
+            "decode_errors": 0,
+            "captions": {
+              "enabled": true,
+              "events": 18,
+              "layout": {
+                "checked": true,
+                "events": 18,
+                "issues": [],
+                "hard_failures": [],
+                "samples": [
+                  {
+                    "t": 1.29,
+                    "box": [
+                      328,
+                      1560,
+                      422,
+                      100
+                    ],
+                    "text": "My name is Italian\\NJojo Oliver, what's"
+                  },
+                  {
+                    "t": 12.87,
+                    "box": [
+                      316,
+                      1560,
+                      448,
+                      100
+                    ],
+                    "text": "Turns out the Great\\NWar really wasn't"
+                  },
+                  {
+                    "t": 22.79,
+                    "box": [
+                      386,
+                      1614,
+                      308,
+                      46
+                    ],
+                    "text": "if they did so."
+                  },
+                  {
+                    "t": 33.06,
+                    "box": [
+                      362,
+                      1614,
+                      356,
+                      46
+                    ],
+                    "text": "promised to us."
+                  }
+                ]
+              }
+            },
+            "frames": {
+              "checked": true,
+              "samples": [
+                {
+                  "mean": 112.7,
+                  "std": 86.3,
+                  "faces": 1,
+                  "face_cx": 0.279
+                },
+                {
+                  "mean": 133.6,
+                  "std": 51.3,
+                  "faces": 0
+                },
+                {
+                  "mean": 57.1,
+                  "std": 50.4,
+                  "faces": 0
+                }
+              ],
+              "face_frames": 1,
+              "cropped_frames": 0
+            },
+            "edit": {
+              "keep": [
+                [
+                  54.88,
+                  58.0
+                ],
+                [
+                  59.99,
+                  83.57
+                ],
+                [
+                  83.93,
+                  90.67
+                ]
+              ],
+              "cuts": 2,
+              "removed_s": 2.35,
+              "applied": true,
+              "reasons": [
+                "2 pause/filler cut(s)"
+              ]
+            }
+          },
+          "reframe_mode": "fit",
+          "track_points": 0,
+          "scores": {
+            "HOOK": 5.8,
+            "CONTEXT": 9.0,
+            "BOUNDARIES": 10.0,
+            "PACING": 8.9,
+            "FRAMING": 8.0,
+            "CAPTIONS": 10.0,
+            "AUDIO": 9.2,
+            "VISUAL": 10.0,
+            "NATURALNESS": 10.0,
+            "OVERALL": 8.9,
+            "VERDICT": "MINOR MANUAL EDIT"
+          },
+          "text": "My name is Italian Jojo Oliver, what's your name? What a nice name. Anyway, bad time to jump out of a painting buddy. Things ain't how they used to be around there in 1922. Let me explain. Turns out the Great War really wasn't that great. And specifically Italy after the First World War was in a rough shape. They joined the first world war because they were promised all these juicy lands if they did so. But turns out Britain and France kinda lied to us Italians. At the Treaty of Versailles, the agreement that ended the war, we only received a teeny tiny amount of what was promised to us.",
+          "clip_id": "c003",
+          "start": 54.88,
+          "end": 90.67
+        }
+      ],
+      "pipeline": {
+        "clips_found": 1209,
+        "rejected_candidates": 1178,
+        "overlap_filtered": 1178,
+        "selected_count": 3,
+        "rendered": 3,
+        "failed": []
+      }
+    }
+  ],
+  "wall_clock_s": 1159.1
+}
