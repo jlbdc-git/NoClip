@@ -212,7 +212,7 @@ flowchart TD
 
 ## 4. Application Screenshots
 
-![NoClip Dashboard](assets/branding/niclip_logo_light.png)
+![NoClip Dashboard](assets/branding/noclip_logo_light.png)
 *Dashboard — first-run Start here card with engine status and project quick actions*
 
 _(Screenshots are from the development build. Packaged app `LATEST_APPLICATION_H5_RC2\NoClip.exe` has the same interface with the branded splash screen.)_
