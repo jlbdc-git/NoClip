@@ -437,7 +437,7 @@ Full logs: `<data_root>/logs/engine.log` (rotating, 2 MB × 3).
 The system has two main components:
 
 ```mermaid
-flowchart BP
+flowchart TD
     subgraph "Flutter Desktop App (Dart)"
         direction LR
         UI[Material Desktop UI]
