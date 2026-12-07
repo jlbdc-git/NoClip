@@ -448,9 +448,9 @@ flowchart TD
     subgraph "Python Engine Subprocess"
         direction LR
         RPCImpl[RPC Implementation]
-        Services[Service Layer: transcription, clips, rendering, compliance, YouTube, etc.]
+        Services[Service Layer]
         FFmpeg[FFmpeg subprocess]
-        Models[AI Models (whisper, Qwen3, YuNet)]
+        Models[AI Models]
         Workspace[Workspace (projects, sources, output, queue, settings)]
     end
 
