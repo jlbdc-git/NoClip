@@ -1,0 +1,202 @@
+#=============================================================================
+# NoClip Git Ignore — comprehensive per-project guidance
+#=============================================================================
+
+#=============================================================================
+# Flutter / Dart
+#=============================================================================
+# Build outputs
+/build/
+/coverage/
+
+# Dart analysis and tooling
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+
+# Generated API docs (never commit generated code)
+**/doc/api/
+
+# IDE-specific
+/.idea/
+*.iml
+
+# Widget preview (generated per-session)
+.widget_preview/
+
+# Flutter build Windows
+windows/**/*.exe
+windows/**/*.dll
+windows/**/*.pdb
+windows/runner/Release/
+flutter_export_*
+
+#=============================================================================
+# Python engine
+#=============================================================================
+# Bytecode and caches
+__pycache__/
+*.py[cod]
+**/*.pyc
+**/*.pyo
+
+# pytest
+.pytest_cache/
+nosetests3
+
+# Python environment (if ever added)
+.env
+.env.local
+venv/
+env/
+.venv/
+
+#=============================================================================
+# Python engine logs & state
+#=============================================================================
+# Engine runtime logs
+logs/
+*.log
+
+# Acceptance / e2e capture logs — per-machine test output
+.e2e/
+
+# Package verification
+.verify_package.exit
+.package.log
+.package.exit
+.engine_test.exit
+.engine_test.log
+.autonomy_analyze.log
+.autonomy_e2e.exit
+.autonomy_e2e.log
+.full_chain_e2e.exit
+.full_chain_e2e.log
+
+#=============================================================================
+# Project workspace data (user-specific, not source)
+#=============================================================================
+# Imported media — originals are never tracked
+projects/
+sources/
+
+# Rendered clips and per-render verdicts
+output/
+
+# Persistent batch queue (SQLite + WAL)
+queue/
+
+# Campaign / compliance data
+campaigns/
+
+# Disk usage snapshot (local metrics)
+analytics/
+
+# Settings and diagnostics (user overrides)
+settings/
+
+# DPAPI-encrypted YouTube token — NEVER commit
+secrets/
+
+# Models — AI model weights are large and user-downloaded
+# They are recorded in docs/ but the actual binaries are not source.
+models/
+
+# Cache / transient intermediates
+cache/
+
+# Legacy / thumbnails from earlier workflow versions
+cache/legacy/
+cache/thumbs/
+
+# Transcript caches from earlier milestones
+.cache/
+
+# Packaged candidates — each is a complete recovery point; keep only the
+# latest released one in a separate archive, not in Git.
+LATEST_APPLICATION*/
+LATEST_APPLICATION_H5_RC1/
+LATEST_APPLICATION_H5_RC2/
+NEXT_APPLICATION/
+open_latest_application.txt
+
+# Windows runner output (if you build from source)
+windows/runner/Build/
+windows/runner/Debug/
+windows/runner/Profile/
+
+# Dot-file logs and temp artifacts (per-machine)
+.autonomy_test.exit
+.backup_h4/
+.backup_h5/
+.backup_h6/
+.cloud-attachments/
+.flutter_full.exit
+.gui.exit
+.h4_ffmpeg/
+.h4_tmp/
+.metadata
+.preserve_f.exit
+.preserve_package.exit
+
+# Debug / personal temp files
+.temp/
+
+# OS temp / cache
+$RECYCLE.BIN/
+**/Thumbs.db
+
+# Visual Studio / IDE temporary
+.vscode/
+
+#=============================================================================
+# Large files — evaluate Git LFS if truly needed
+#=============================================================================
+# AI model weights (.gguf, .bin, .pt, .onnx > 10MB)
+models/**/*.gguf
+models/**/*.bin
+models/**/*.pt
+models/**/*.onnx
+
+# Large generated media (> 5MB)
+output/**/*.mp4
+output/**/*.json
+
+# Full FFmpeg source archives or build scripts (document in docs/ instead)
+# FFmpeg distribution preparation is documented in docs/FFMPEG_DISTRIBUTION_PREPARATION.md
+
+# Flutter integration test reports and artifacts
+flutter_test*
+integration_test/
+
+# autonomy planning data — per-machine, not source
+autonomy/
+
+# published — publish records and campaign data (user-specific)
+published/
+
+#=============================================================================
+# OS and developer artifacts
+#=============================================================================
+# Windows-specific
+thumbs.db
+ehthumbs.db
+Icon
+
+# Mac-specific
+.DS_Store
+
+#=============================================================================
+# Always keep these tracked (verified by .e2e/h5/gui_gate5.log passing):
+#=============================================================================
+# - lib/ — Flutter application source
+# - engine/ — Python engine source
+# - tools/ — packaging and verification scripts
+# - docs/ — all documentation and reports
+# - assets/branding/ — branding assets and icons
+# - pubspec.yaml / pubspec.lock — dependency manifests
+# - analysis_options.yaml — lint configuration
+# - THIRD_PARTY_NOTICES.md — licensing attributions
+# - README.md — project overview
+# - windows/runner/ — Windows runner config (not build output)
